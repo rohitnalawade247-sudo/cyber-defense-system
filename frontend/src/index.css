@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 6%;
+    --foreground: 180 10% 85%;
+
+    --card: 220 18% 10%;
+    --card-foreground: 180 10% 85%;
+
+    --popover: 220 18% 10%;
+    --popover-foreground: 180 10% 85%;
+
+    --primary: 160 100% 45%;
+    --primary-foreground: 220 20% 6%;
+
+    --secondary: 220 15% 16%;
+    --secondary-foreground: 180 10% 85%;
+
+    --muted: 220 15% 14%;
+    --muted-foreground: 220 10% 50%;
+
+    --accent: 200 100% 50%;
+    --accent-foreground: 220 20% 6%;
+
+    --destructive: 0 80% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 40 100% 50%;
+    --warning-foreground: 220 20% 6%;
+
+    --success: 160 100% 45%;
+    --success-foreground: 220 20% 6%;
+
+    --threat-low: 160 100% 45%;
+    --threat-medium: 40 100% 50%;
+    --threat-high: 0 80% 55%;
+    --threat-critical: 330 100% 50%;
+
+    --border: 220 15% 18%;
+    --input: 220 15% 16%;
+    --ring: 160 100% 45%;
+
+    --radius: 0.5rem;
+
+    --glow-primary: 0 0 20px hsl(160 100% 45% / 0.3);
+    --glow-accent: 0 0 20px hsl(200 100% 50% / 0.3);
+    --glow-destructive: 0 0 20px hsl(0 80% 55% / 0.3);
+
+    --sidebar-background: 220 20% 8%;
+    --sidebar-foreground: 180 10% 85%;
+    --sidebar-primary: 160 100% 45%;
+    --sidebar-primary-foreground: 220 20% 6%;
+    --sidebar-accent: 220 15% 14%;
+    --sidebar-accent-foreground: 180 10% 85%;
+    --sidebar-border: 220 15% 18%;
+    --sidebar-ring: 160 100% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+@layer utilities {
+  .cyber-glow {
+    box-shadow: var(--glow-primary);
+  }
+  .cyber-glow-accent {
+    box-shadow: var(--glow-accent);
+  }
+  .cyber-glow-destructive {
+    box-shadow: var(--glow-destructive);
+  }
+  .cyber-border {
+    border: 1px solid hsl(var(--primary) / 0.3);
+  }
+  .cyber-grid {
+    background-image:
+      linear-gradient(hsl(var(--primary) / 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--primary) / 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .scanline {
+    background: linear-gradient(
+      to bottom,
+      transparent 50%,
+      hsl(var(--primary) / 0.02) 50%
+    );
+    background-size: 100% 4px;
+    pointer-events: none;
+  }
+  .text-glow {
+    text-shadow: 0 0 10px hsl(var(--primary) / 0.5);
+  }
+}

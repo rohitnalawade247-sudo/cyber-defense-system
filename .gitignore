@@ -1,0 +1,55 @@
+# ============================================================
+#  CYBER-SENTINEL — Root .gitignore
+# ============================================================
+
+# ------ Python ------
+backend/venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+*.egg
+
+# ------ Node / Frontend ------
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ------ Build Outputs ------
+dist/
+dist-ssr/
+build/
+frontend/dist/
+frontend/build/
+
+# ------ Environment / Secrets ------
+.env
+.env.*
+!.env.example
+
+# ------ Editor & OS ------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ------ Logs ------
+logs/
+*.log
+
+# ------ Misc ------
+*.local
+*.cache
